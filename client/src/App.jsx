@@ -30,10 +30,11 @@ export default function App() {
         setError(body.error || 'RSVP failed.');
         return;
       }
-      const updatedEvent = await res.json();
-      const existing = events.find((e) => e.id === updatedEvent.id);
-      existing.attendees = updatedEvent.attendees;
-      setEvents(events);
+      // const updatedEvent = await res.json();
+      // const existing = events.find((e) => e.id === updatedEvent.id);
+      // existing.attendees = updatedEvent.attendees;
+      // setEvents(events);
+      await  loadEvents()
     } catch (err) {
       setError('RSVP failed.');
     }

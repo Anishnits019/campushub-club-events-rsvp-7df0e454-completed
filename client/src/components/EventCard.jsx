@@ -16,7 +16,7 @@ export default function EventCard({ event, onRsvp }) {
         <p className="seats-left">{seatsLeft} seats left</p>
       )}
       <button onClick={() => onRsvp(event.id)} disabled={isFull}>
-        RSVP
+      {isFull?'Full':'RSVP'}
       </button>
     </div>
   );
